@@ -135,6 +135,7 @@ INSERT INTO "data_sync_logs" VALUES(120,'laliganacional','temporada 2026-27','20
 INSERT INTO "data_sync_logs" VALUES(121,'laliganacional','temporada 2026-27','2026-12-26T20:53:38+00:00','2026-12-26T20:54:15+00:00','success',0,0,15,0,'13 pedidos al sitio; omitidos (al día o por límite): 114');
 INSERT INTO "data_sync_logs" VALUES(122,'laliganacional','temporada 2026-27','2026-12-27T02:34:31+00:00','2026-12-27T02:35:08+00:00','success',0,0,15,0,'13 pedidos al sitio; omitidos (al día o por límite): 114');
 INSERT INTO "data_sync_logs" VALUES(123,'laliganacional','temporada 2026-27','2026-12-27T11:48:16+00:00','2026-12-27T11:48:41+00:00','success',0,0,11,0,'9 pedidos al sitio; omitidos (al día o por límite): 118');
+INSERT INTO "data_sync_logs" VALUES(124,'laliganacional','temporada 2026-27','2026-12-27T21:26:55+00:00','2026-12-27T21:27:20+00:00','success',0,0,11,0,'9 pedidos al sitio; omitidos (al día o por límite): 118');
 CREATE TABLE entity_aliases (
   entity_type   TEXT NOT NULL CHECK (entity_type IN ('team', 'player')),
   alias_key     TEXT NOT NULL,
@@ -847,17 +848,17 @@ INSERT INTO "games" VALUES(122,1,'2026-27|2026-12-22|independiente-o|platense','
 INSERT INTO "games" VALUES(123,1,'2026-27|2026-12-22|penarol-mdp|argentino-j','laliganacional','v2ZeXXR3JP80wsR1jMkLYZTg7nGATPe1e-1wh0eZ-KvodQe8bU9duNrw==','https://www.laliganacional.com.ar/laliga/partido/v2ZeXXR3JP80wsR1jMkLYZTg7nGATPe1e-1wh0eZ-KvodQe8bU9duNrw==/penarol-mdp-vs-argentino-j','2026-12-22','21:00',NULL,NULL,'ISLAS MALVINAS',3,4,85,76,'final','box_score','7197af166c2e0d0c02c49af6669766d5367ef44459dadc0ef95b00472113a4d0',2,'2026-12-08T05:41:13+00:00','2026-12-23T03:20:24+00:00','2026-12-27T02:34:53+00:00');
 INSERT INTO "games" VALUES(124,1,'2026-27|2026-12-22|san-martin-c|la-union-fsa','laliganacional','v27bIoSb6MkFTEzNW8ZgSjWeGYOcEemG3Pf5oQsRNMvTo6_FZWdbwd1g==','https://www.laliganacional.com.ar/laliga/partido/v27bIoSb6MkFTEzNW8ZgSjWeGYOcEemG3Pf5oQsRNMvTo6_FZWdbwd1g==/san-martin-c-vs-la-union-fsa','2026-12-22','21:30',NULL,NULL,'RAUL ARGENTO ORTIZ',6,12,78,65,'final','box_score','062be977476109de4b5ce5086f90c783679b630a4b0f2a4a306f5c90ac4509ff',2,'2026-12-08T05:41:13+00:00','2026-12-23T03:20:27+00:00','2026-12-27T02:34:56+00:00');
 INSERT INTO "games" VALUES(125,1,'2026-27|2026-12-22|lanus|san-lorenzo','laliganacional','v2Zr4PwDBnYQmQbC5NxSZE53y74tZWqP9_Yi2DkqiQdN3xr5pP9752JA==','https://www.laliganacional.com.ar/laliga/partido/v2Zr4PwDBnYQmQbC5NxSZE53y74tZWqP9_Yi2DkqiQdN3xr5pP9752JA==/lanus-vs-san-lorenzo','2026-12-22','22:05',NULL,NULL,'ANTONIO ROTILI',1,18,67,69,'final','box_score','6369af63151adce74e99ea75589a6bb41d18dd12553ff5545e50915dbf7a3a69',2,'2026-12-08T05:41:13+00:00','2026-12-23T03:20:31+00:00','2026-12-27T02:34:59+00:00');
-INSERT INTO "games" VALUES(126,1,'2026-27|2026-12-27|independiente-o|atenas-c','laliganacional','v2ZDfF-Q1Uflf2We84NQQ_P7EKyCEnxQ6cpqiFm_eE3YhpSEAn0GCxMg==','https://www.laliganacional.com.ar/laliga/partido/v2ZDfF-Q1Uflf2We84NQQ_P7EKyCEnxQ6cpqiFm_eE3YhpSEAn0GCxMg==/independiente-o-vs-atenas-c','2026-12-27','21:00',NULL,NULL,'EL GIGANTE DE LA RUTA 9',17,13,NULL,NULL,'scheduled','scheduled','945cc4d296aa44b4430f35915fb55b833e7118841b4494b2a577f13e6fc8a902',1,'2026-12-13T19:56:47+00:00','2026-12-13T19:56:47+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(127,1,'2026-27|2026-12-27|obera|regatas-c','laliganacional','v2SsHTGsf2h8t45nQRZmbxNPhci-cDsd8qznZT0SCvflndV1jvMA9CeA==','https://www.laliganacional.com.ar/laliga/partido/v2SsHTGsf2h8t45nQRZmbxNPhci-cDsd8qznZT0SCvflndV1jvMA9CeA==/obera-vs-regatas-c','2026-12-27','21:00',NULL,NULL,'DR. LUIS AUGUSTO DERNA',15,10,NULL,NULL,'scheduled','scheduled','e532bd0a488a75d3f8de7b897a6647738f5620cd5c9ce9330abfe31076798e2b',1,'2026-12-13T19:56:47+00:00','2026-12-13T19:56:47+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(128,1,'2026-27|2026-12-27|olimpico-lb|quimsa','laliganacional','v2E1GukgoeZnrklvSqyNhGBz4LetcOPzoQpXhIqmviZCsA67iFaJRJXQ==','https://www.laliganacional.com.ar/laliga/partido/v2E1GukgoeZnrklvSqyNhGBz4LetcOPzoQpXhIqmviZCsA67iFaJRJXQ==/olimpico-lb-vs-quimsa','2026-12-27','22:05',NULL,NULL,'VICENTE ROSALES',8,11,NULL,NULL,'scheduled','scheduled','488f05ee2d54caf0c74445104439f73cb7629b49069113df69cf6f0fba954f28',1,'2026-12-13T19:56:47+00:00','2026-12-13T19:56:47+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(129,1,'2026-27|2026-12-28|ferro|san-lorenzo','laliganacional','v2-C7O95CFjH9LVDus5T_285Wa1vgqcdbtvdwr9GWoWzamKOWA2Kn3Cw==','https://www.laliganacional.com.ar/laliga/partido/v2-C7O95CFjH9LVDus5T_285Wa1vgqcdbtvdwr9GWoWzamKOWA2Kn3Cw==/ferro-vs-san-lorenzo','2026-12-28','20:05',NULL,NULL,'HECTOR ETCHART',5,18,NULL,NULL,'scheduled','scheduled','b84d24ade71654dc6965bdbcce100f1b1d0fef35b8e6c03734b1c92a238e6fc0',1,'2026-12-14T10:44:53+00:00','2026-12-14T10:44:53+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(130,1,'2026-27|2026-12-28|racing-ch|argentino-j','laliganacional','v2q4nzRwxPVpJ6vDYL4N0dWCQh0Etp1k5xGaSzCUVzEnGAOcbulmSttg==','https://www.laliganacional.com.ar/laliga/partido/v2q4nzRwxPVpJ6vDYL4N0dWCQh0Etp1k5xGaSzCUVzEnGAOcbulmSttg==/racing-ch-vs-argentino-j','2026-12-28','21:00',NULL,NULL,'GRILON ARENA',16,4,NULL,NULL,'scheduled','scheduled','506a9ddf8b1633d5605e0b76a24d0cbe2b642490d6c912ed70efa982d92a0590',1,'2026-12-14T10:44:53+00:00','2026-12-14T10:44:53+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(131,1,'2026-27|2026-12-28|platense|boca','laliganacional','v2ai1RyJ9PmPCSBjusUsgFB_ZePF_cYw9cRzZRK1w9IVraoDSJ4NFjTg==','https://www.laliganacional.com.ar/laliga/partido/v2ai1RyJ9PmPCSBjusUsgFB_ZePF_cYw9cRzZRK1w9IVraoDSJ4NFjTg==/platense-vs-boca','2026-12-28','22:05',NULL,NULL,'CIUDAD DE VICENTE LOPEZ',9,14,NULL,NULL,'scheduled','scheduled','24668421ac5872f9153e3f5356690b9d30a5ccbd0be09c402a6523ed10648b4f',1,'2026-12-14T10:44:53+00:00','2026-12-14T10:44:53+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(132,1,'2026-27|2026-12-29|obera|la-union-fsa','laliganacional','v2eNdoi_QTc1zXtNIvxQGCwGPpnLZ-VDvrGBhyEUxJNJYI5Z7ZtO2ydg==','https://www.laliganacional.com.ar/laliga/partido/v2eNdoi_QTc1zXtNIvxQGCwGPpnLZ-VDvrGBhyEUxJNJYI5Z7ZtO2ydg==/obera-vs-la-union-fsa','2026-12-29','21:00',NULL,NULL,'DR. LUIS AUGUSTO DERNA',15,12,NULL,NULL,'scheduled','scheduled','07240565d5327f73d98a7749ff7319ac4341cbba5eef9d16f0607084eac913cc',1,'2026-12-15T08:40:44+00:00','2026-12-15T08:40:44+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(133,1,'2026-27|2026-12-29|instituto|independiente-o','laliganacional','v2p-4PCBkAjfFX6e9K0e1UXXTIcPjAdMoWxmF1Pqe_Inq5aD6w1XaBFQ==','https://www.laliganacional.com.ar/laliga/partido/v2p-4PCBkAjfFX6e9K0e1UXXTIcPjAdMoWxmF1Pqe_Inq5aD6w1XaBFQ==/instituto-vs-independiente-o','2026-12-29','21:00',NULL,NULL,'ANGEL SANDRIN',7,17,NULL,NULL,'scheduled','scheduled','bf7152e858aaef0a145ef6bdfe925c069103e7c6cc32fc922d69df70d8a7c1dc',1,'2026-12-15T08:40:44+00:00','2026-12-15T08:40:44+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(134,1,'2026-27|2026-12-29|san-martin-c|regatas-c','laliganacional','v2I3Wc4Wmb3JxhPYnEUuoU34z6Wdpaxe_DMZlu15HWqrg_ItDp64nd_g==','https://www.laliganacional.com.ar/laliga/partido/v2I3Wc4Wmb3JxhPYnEUuoU34z6Wdpaxe_DMZlu15HWqrg_ItDp64nd_g==/san-martin-c-vs-regatas-c','2026-12-29','22:05',NULL,NULL,'RAUL ARGENTO ORTIZ',6,10,NULL,NULL,'scheduled','scheduled','7b372c013b787e60f29b6ecfb7bd6893e69d971071b69715601a7b59c6b8cf75',1,'2026-12-15T08:40:44+00:00','2026-12-15T08:40:44+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(135,1,'2026-27|2027-01-10|instituto|boca','laliganacional','v20Zt4x94tNj6XWi77ADD1jm_g3FTQWCcmAGsBGutLRODoFvuluSDNEw==','https://www.laliganacional.com.ar/laliga/partido/v20Zt4x94tNj6XWi77ADD1jm_g3FTQWCcmAGsBGutLRODoFvuluSDNEw==/instituto-vs-boca','2027-01-10','00:00',NULL,NULL,'ANGEL SANDRIN',7,14,NULL,NULL,'scheduled','scheduled','828308c3f020341b38a1e02a7b86955456c95e48f059e6b25a814745191f6226',1,'2026-12-26T11:41:51+00:00','2026-12-26T11:41:51+00:00','2026-12-27T11:48:32+00:00');
-INSERT INTO "games" VALUES(136,1,'2026-27|2027-01-10|platense|san-martin-c','laliganacional','v2e9j-TlPnZ-dj3oVTHFWFhxX23R29yu2idUOpaIm-uKr6AQHVjgiXhQ==','https://www.laliganacional.com.ar/laliga/partido/v2e9j-TlPnZ-dj3oVTHFWFhxX23R29yu2idUOpaIm-uKr6AQHVjgiXhQ==/platense-vs-san-martin-c','2027-01-10','00:00',NULL,NULL,'CIUDAD DE VICENTE LOPEZ',9,6,NULL,NULL,'scheduled','scheduled','adc169bacc6f842d31a6367f774cb8fd4e2e2201d806375982cffcdec114428b',1,'2026-12-26T11:41:51+00:00','2026-12-26T11:41:51+00:00','2026-12-27T11:48:32+00:00');
+INSERT INTO "games" VALUES(126,1,'2026-27|2026-12-27|independiente-o|atenas-c','laliganacional','v2ZDfF-Q1Uflf2We84NQQ_P7EKyCEnxQ6cpqiFm_eE3YhpSEAn0GCxMg==','https://www.laliganacional.com.ar/laliga/partido/v2ZDfF-Q1Uflf2We84NQQ_P7EKyCEnxQ6cpqiFm_eE3YhpSEAn0GCxMg==/independiente-o-vs-atenas-c','2026-12-27','21:00',NULL,NULL,'EL GIGANTE DE LA RUTA 9',17,13,NULL,NULL,'scheduled','scheduled','945cc4d296aa44b4430f35915fb55b833e7118841b4494b2a577f13e6fc8a902',1,'2026-12-13T19:56:47+00:00','2026-12-13T19:56:47+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(127,1,'2026-27|2026-12-27|obera|regatas-c','laliganacional','v2SsHTGsf2h8t45nQRZmbxNPhci-cDsd8qznZT0SCvflndV1jvMA9CeA==','https://www.laliganacional.com.ar/laliga/partido/v2SsHTGsf2h8t45nQRZmbxNPhci-cDsd8qznZT0SCvflndV1jvMA9CeA==/obera-vs-regatas-c','2026-12-27','21:00',NULL,NULL,'DR. LUIS AUGUSTO DERNA',15,10,NULL,NULL,'scheduled','scheduled','e532bd0a488a75d3f8de7b897a6647738f5620cd5c9ce9330abfe31076798e2b',1,'2026-12-13T19:56:47+00:00','2026-12-13T19:56:47+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(128,1,'2026-27|2026-12-27|olimpico-lb|quimsa','laliganacional','v2E1GukgoeZnrklvSqyNhGBz4LetcOPzoQpXhIqmviZCsA67iFaJRJXQ==','https://www.laliganacional.com.ar/laliga/partido/v2E1GukgoeZnrklvSqyNhGBz4LetcOPzoQpXhIqmviZCsA67iFaJRJXQ==/olimpico-lb-vs-quimsa','2026-12-27','22:05',NULL,NULL,'VICENTE ROSALES',8,11,NULL,NULL,'scheduled','scheduled','488f05ee2d54caf0c74445104439f73cb7629b49069113df69cf6f0fba954f28',1,'2026-12-13T19:56:47+00:00','2026-12-13T19:56:47+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(129,1,'2026-27|2026-12-28|ferro|san-lorenzo','laliganacional','v2-C7O95CFjH9LVDus5T_285Wa1vgqcdbtvdwr9GWoWzamKOWA2Kn3Cw==','https://www.laliganacional.com.ar/laliga/partido/v2-C7O95CFjH9LVDus5T_285Wa1vgqcdbtvdwr9GWoWzamKOWA2Kn3Cw==/ferro-vs-san-lorenzo','2026-12-28','20:05',NULL,NULL,'HECTOR ETCHART',5,18,NULL,NULL,'scheduled','scheduled','b84d24ade71654dc6965bdbcce100f1b1d0fef35b8e6c03734b1c92a238e6fc0',1,'2026-12-14T10:44:53+00:00','2026-12-14T10:44:53+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(130,1,'2026-27|2026-12-28|racing-ch|argentino-j','laliganacional','v2q4nzRwxPVpJ6vDYL4N0dWCQh0Etp1k5xGaSzCUVzEnGAOcbulmSttg==','https://www.laliganacional.com.ar/laliga/partido/v2q4nzRwxPVpJ6vDYL4N0dWCQh0Etp1k5xGaSzCUVzEnGAOcbulmSttg==/racing-ch-vs-argentino-j','2026-12-28','21:00',NULL,NULL,'GRILON ARENA',16,4,NULL,NULL,'scheduled','scheduled','506a9ddf8b1633d5605e0b76a24d0cbe2b642490d6c912ed70efa982d92a0590',1,'2026-12-14T10:44:53+00:00','2026-12-14T10:44:53+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(131,1,'2026-27|2026-12-28|platense|boca','laliganacional','v2ai1RyJ9PmPCSBjusUsgFB_ZePF_cYw9cRzZRK1w9IVraoDSJ4NFjTg==','https://www.laliganacional.com.ar/laliga/partido/v2ai1RyJ9PmPCSBjusUsgFB_ZePF_cYw9cRzZRK1w9IVraoDSJ4NFjTg==/platense-vs-boca','2026-12-28','22:05',NULL,NULL,'CIUDAD DE VICENTE LOPEZ',9,14,NULL,NULL,'scheduled','scheduled','24668421ac5872f9153e3f5356690b9d30a5ccbd0be09c402a6523ed10648b4f',1,'2026-12-14T10:44:53+00:00','2026-12-14T10:44:53+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(132,1,'2026-27|2026-12-29|obera|la-union-fsa','laliganacional','v2eNdoi_QTc1zXtNIvxQGCwGPpnLZ-VDvrGBhyEUxJNJYI5Z7ZtO2ydg==','https://www.laliganacional.com.ar/laliga/partido/v2eNdoi_QTc1zXtNIvxQGCwGPpnLZ-VDvrGBhyEUxJNJYI5Z7ZtO2ydg==/obera-vs-la-union-fsa','2026-12-29','21:00',NULL,NULL,'DR. LUIS AUGUSTO DERNA',15,12,NULL,NULL,'scheduled','scheduled','07240565d5327f73d98a7749ff7319ac4341cbba5eef9d16f0607084eac913cc',1,'2026-12-15T08:40:44+00:00','2026-12-15T08:40:44+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(133,1,'2026-27|2026-12-29|instituto|independiente-o','laliganacional','v2p-4PCBkAjfFX6e9K0e1UXXTIcPjAdMoWxmF1Pqe_Inq5aD6w1XaBFQ==','https://www.laliganacional.com.ar/laliga/partido/v2p-4PCBkAjfFX6e9K0e1UXXTIcPjAdMoWxmF1Pqe_Inq5aD6w1XaBFQ==/instituto-vs-independiente-o','2026-12-29','21:00',NULL,NULL,'ANGEL SANDRIN',7,17,NULL,NULL,'scheduled','scheduled','bf7152e858aaef0a145ef6bdfe925c069103e7c6cc32fc922d69df70d8a7c1dc',1,'2026-12-15T08:40:44+00:00','2026-12-15T08:40:44+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(134,1,'2026-27|2026-12-29|san-martin-c|regatas-c','laliganacional','v2I3Wc4Wmb3JxhPYnEUuoU34z6Wdpaxe_DMZlu15HWqrg_ItDp64nd_g==','https://www.laliganacional.com.ar/laliga/partido/v2I3Wc4Wmb3JxhPYnEUuoU34z6Wdpaxe_DMZlu15HWqrg_ItDp64nd_g==/san-martin-c-vs-regatas-c','2026-12-29','22:05',NULL,NULL,'RAUL ARGENTO ORTIZ',6,10,NULL,NULL,'scheduled','scheduled','7b372c013b787e60f29b6ecfb7bd6893e69d971071b69715601a7b59c6b8cf75',1,'2026-12-15T08:40:44+00:00','2026-12-15T08:40:44+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(135,1,'2026-27|2027-01-10|instituto|boca','laliganacional','v20Zt4x94tNj6XWi77ADD1jm_g3FTQWCcmAGsBGutLRODoFvuluSDNEw==','https://www.laliganacional.com.ar/laliga/partido/v20Zt4x94tNj6XWi77ADD1jm_g3FTQWCcmAGsBGutLRODoFvuluSDNEw==/instituto-vs-boca','2027-01-10','00:00',NULL,NULL,'ANGEL SANDRIN',7,14,NULL,NULL,'scheduled','scheduled','828308c3f020341b38a1e02a7b86955456c95e48f059e6b25a814745191f6226',1,'2026-12-26T11:41:51+00:00','2026-12-26T11:41:51+00:00','2026-12-27T21:27:11+00:00');
+INSERT INTO "games" VALUES(136,1,'2026-27|2027-01-10|platense|san-martin-c','laliganacional','v2e9j-TlPnZ-dj3oVTHFWFhxX23R29yu2idUOpaIm-uKr6AQHVjgiXhQ==','https://www.laliganacional.com.ar/laliga/partido/v2e9j-TlPnZ-dj3oVTHFWFhxX23R29yu2idUOpaIm-uKr6AQHVjgiXhQ==/platense-vs-san-martin-c','2027-01-10','00:00',NULL,NULL,'CIUDAD DE VICENTE LOPEZ',9,6,NULL,NULL,'scheduled','scheduled','adc169bacc6f842d31a6367f774cb8fd4e2e2201d806375982cffcdec114428b',1,'2026-12-26T11:41:51+00:00','2026-12-26T11:41:51+00:00','2026-12-27T21:27:11+00:00');
 CREATE TABLE official_standings (
   season_id     INTEGER NOT NULL REFERENCES seasons(id),
   phase         TEXT NOT NULL,
@@ -868,24 +869,24 @@ CREATE TABLE official_standings (
   captured_at   TEXT NOT NULL,
   PRIMARY KEY (season_id, phase, team_id)
 );
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',1,7,12,10,2,950,899,22,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',2,3,11,9,2,901,835,20,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',3,2,15,12,3,1184,1099,27,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',4,11,15,11,4,1253,1161,26,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',5,13,14,9,5,1172,1085,23,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',6,17,11,6,5,1012,953,17,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',7,8,13,7,6,1114,1102,20,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',8,15,13,7,6,1078,1083,20,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',9,16,14,7,7,1142,1135,21,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',10,14,12,6,6,1009,975,18,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',11,5,13,5,8,1080,1112,18,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',12,9,13,5,8,979,999,18,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',13,10,11,4,7,848,861,15,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',14,4,14,5,9,1086,1158,19,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',15,6,13,4,9,1033,1112,17,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',16,18,15,4,11,1047,1219,19,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',17,1,15,4,11,1127,1163,19,'2026-12-27T11:48:41+00:00');
-INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',18,12,12,3,9,931,995,15,'2026-12-27T11:48:41+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',1,7,12,10,2,950,899,22,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',2,3,11,9,2,901,835,20,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',3,2,15,12,3,1184,1099,27,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',4,11,15,11,4,1253,1161,26,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',5,13,14,9,5,1172,1085,23,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',6,17,11,6,5,1012,953,17,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',7,8,13,7,6,1114,1102,20,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',8,15,13,7,6,1078,1083,20,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',9,16,14,7,7,1142,1135,21,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',10,14,12,6,6,1009,975,18,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',11,5,13,5,8,1080,1112,18,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',12,9,13,5,8,979,999,18,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',13,10,11,4,7,848,861,15,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',14,4,14,5,9,1086,1158,19,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',15,6,13,4,9,1033,1112,17,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',16,18,15,4,11,1047,1219,19,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',17,1,15,4,11,1127,1163,19,'2026-12-27T21:27:20+00:00');
+INSERT INTO "official_standings" VALUES(1,'SERIE REGULAR',18,12,12,3,9,931,995,15,'2026-12-27T21:27:20+00:00');
 CREATE TABLE player_game_stats (
   game_id       INTEGER NOT NULL REFERENCES games(id),
   player_id     INTEGER NOT NULL REFERENCES players(id),
@@ -4567,24 +4568,24 @@ CREATE TABLE team_seasons (
   updated_at      TEXT NOT NULL,
   PRIMARY KEY (season_id, team_id)
 );
-INSERT INTO "team_seasons" VALUES(1,10,'114561','/escudos/1424/114561','1424-114561.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,6,'113546','/escudos/1426/113546','1426-113546.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,2,'112553','/escudos/1474/112553','1474-112553.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,13,'112793','/escudos/1498/112793','1498-112793.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,12,'114763','/escudos/1541/114763','1541-114763.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,7,'112809','/escudos/1790/112809','1790-112809.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,11,'112657','/escudos/1869/112657','1869-112657.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,8,'113870','/escudos/1882/113870','1882-113870.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,14,'114735','/escudos/19/114735','19-114735.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,4,'115240','/escudos/1932/115240','1932-115240.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,16,'114607','/escudos/1992/114607','1992-114607.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,17,'114628','/escudos/2025/114628','2025-114628.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,15,'113652','/escudos/2305/113652','2305-113652.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,3,'114902','/escudos/2376/114902','2376-114902.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,5,'112566','/escudos/46/112566','46-112566.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,1,'112600','/escudos/63/112600','63-112600.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,9,'112549','/escudos/80/112549','80-112549.webp',NULL,'2026-12-27T11:48:32+00:00');
-INSERT INTO "team_seasons" VALUES(1,18,'113373','/escudos/88/113373','88-113373.webp',NULL,'2026-12-27T11:48:32+00:00');
+INSERT INTO "team_seasons" VALUES(1,10,'114561','/escudos/1424/114561','1424-114561.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,6,'113546','/escudos/1426/113546','1426-113546.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,2,'112553','/escudos/1474/112553','1474-112553.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,13,'112793','/escudos/1498/112793','1498-112793.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,12,'114763','/escudos/1541/114763','1541-114763.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,7,'112809','/escudos/1790/112809','1790-112809.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,11,'112657','/escudos/1869/112657','1869-112657.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,8,'113870','/escudos/1882/113870','1882-113870.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,14,'114735','/escudos/19/114735','19-114735.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,4,'115240','/escudos/1932/115240','1932-115240.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,16,'114607','/escudos/1992/114607','1992-114607.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,17,'114628','/escudos/2025/114628','2025-114628.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,15,'113652','/escudos/2305/113652','2305-113652.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,3,'114902','/escudos/2376/114902','2376-114902.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,5,'112566','/escudos/46/112566','46-112566.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,1,'112600','/escudos/63/112600','63-112600.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,9,'112549','/escudos/80/112549','80-112549.webp',NULL,'2026-12-27T21:27:11+00:00');
+INSERT INTO "team_seasons" VALUES(1,18,'113373','/escudos/88/113373','88-113373.webp',NULL,'2026-12-27T21:27:11+00:00');
 CREATE TABLE teams (
   id            INTEGER PRIMARY KEY,
   name          TEXT NOT NULL,                 -- nombre tal como lo publica la fuente
